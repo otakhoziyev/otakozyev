@@ -1,0 +1,27 @@
+th{
+    
+    padding: 20px 40px;
+    background-color: rgb(72, 78, 78);
+}
+td{
+     
+      padding: 20px 40px;
+}
+table{
+    border-collapse: collapse;
+}
+img{
+    width: 50px;
+    height: 50px;
+    border-radius:50% ;
+}
+.div{
+   display: flex;
+    align-items: center;
+}
+.s5{
+    color: black;
+}
+.s6{
+  align-items: center;
+}
